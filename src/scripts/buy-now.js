@@ -5,6 +5,7 @@
  */
 
 import '../styles/bundle.css';
+import './content-protection.js';
 import { productsConfig } from '../config/products.config.js';
 import { MobileNav } from './mobile-nav.js';
 import { initSharedCart } from './cart.js';

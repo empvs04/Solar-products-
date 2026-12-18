@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="theme-color" content="{{ settings.color_primary | default: '#223A5F' }}">
     <link rel="canonical" href="{{ canonical_url }}">
     
@@ -50,6 +51,7 @@
     {{ 'vidhyut-cart.css' | asset_url | stylesheet_tag }}
     {{ 'vidhyut-footer.css' | asset_url | stylesheet_tag }}
     {{ 'vidhyut-policy-modal.css' | asset_url | stylesheet_tag }}
+    {{ 'vidhyut-content-protection.css' | asset_url | stylesheet_tag }}
 
     <!-- Anti-FOUC Drawer Isolation & Viewport Overflow Protection -->
     <style>
@@ -135,6 +137,7 @@
     <script src="{{ 'vidhyut-cart.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'vidhyut-theme.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'vidhyut-policy-modal.js' | asset_url }}?v={{ 'now' | date: '%s' }}" defer="defer"></script>
+    <script src="{{ 'vidhyut-content-protection.js' | asset_url }}" defer="defer"></script>
 
     <script>
       (function() {

@@ -3,6 +3,7 @@
  */
 
 import '../styles/bundle.css';
+import './content-protection.js';
 
 import { shopifyBannersConfig } from '../config/shopify-banners.config.js';
 import { HeroCarousel } from './carousel.js';

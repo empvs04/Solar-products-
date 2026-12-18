@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Vidhyut Saathi - Isolated Content Protection & Security Styles
+   Preserves all existing layout, colors, spacing, forms, and interactions.
+   ========================================================================== */
+
+/* Restrict casual text selection and mobile long-press callout on content */
+body {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Keep form controls, editable regions, and interactive inputs 100% functional */
+input:not([type='button']):not([type='submit']):not([type='reset']):not([type='checkbox']):not([type='radio']),
+textarea,
+select,
+option,
+[contenteditable='true'],
+[contenteditable=''],
+[role='textbox'],
+.vs-allow-select {
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+  user-select: text !important;
+  -webkit-touch-callout: default !important;
+}
+
+/* Protect images, banners, product media, and vector graphics from dragging/callout */
+img,
+picture,
+svg {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+  user-drag: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Protect videos and hide native download button where supported */
+video {
+  -webkit-user-drag: none;
+  user-drag: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+video::-webkit-media-controls-download-button {
+  display: none;
+}
+
+video::-webkit-media-controls-enclosure {
+  overflow: hidden;
+}
